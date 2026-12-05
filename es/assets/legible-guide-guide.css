@@ -1,0 +1,44 @@
+html[lang="es"] p,html[lang="es"] li,html[lang="es"] blockquote,html[lang="es"] summary{text-wrap:pretty}html[lang="es"] h1,html[lang="es"] h2,html[lang="es"] h3,html[lang="es"] h4,html[lang="es"] .intro,html[lang="es"] .lead,html[lang="es"] .eyebrow,html[lang="es"] figcaption,html[lang="es"] .small{text-wrap:balance}
+html[lang="es"] body{font-size:18.4px}
+html[lang="es"] .eyebrow{font-size:13.8px}
+html[lang="es"] .intro{font-size:19.5px}
+html[lang="es"] .hero-meta{font-size:11.2px}
+html[lang="es"] .card-topline{font-size:11.2px}
+html[lang="es"] .signup-card h2{font-size:41.4px}
+html[lang="es"] .card-intro{font-size:16.1px}
+html[lang="es"] label{font-size:15.0px}
+html[lang="es"] input{font-size:18.4px}
+html[lang="es"] .button{font-size:16.1px}
+html[lang="es"] .button span[aria-hidden]{font-size:25.3px}
+html[lang="es"] .small{font-size:13.8px}
+html[lang="es"] .status{font-size:16.2px}
+html[lang="es"] .card-bottom{font-size:13.8px}
+html[lang="es"] .success-icon{font-size:32.2px}
+html[lang="es"] .signup-card h3{font-size:32.2px}
+html[lang="es"] .signup-card #success p{font-size:16.1px}
+html[lang="es"] #success .small{font-size:15.0px}
+html[lang="es"] .proof-inner>p{font-size:12.5px}
+html[lang="es"] .proof span{font-size:11.2px}
+html[lang="es"] .guide-visual>p{font-size:11.2px}
+html[lang="es"] .inside h2,html[lang="es"] .sample h2,html[lang="es"] .coach h2,html[lang="es"] .faq h2{font-size:46.0px}
+html[lang="es"] .inside-copy>p:not(.eyebrow),html[lang="es"] .coach p:not(.eyebrow){font-size:17.2px}
+html[lang="es"] .windows h3{font-size:23.0px}
+html[lang="es"] .windows p{font-size:16.2px}
+html[lang="es"] .text-link{font-size:16.2px}
+html[lang="es"] .sample>div>p:last-child{font-size:16.2px}
+html[lang="es"] .script-label{font-size:11.2px}
+html[lang="es"] .coach h2{font-size:39.1px}
+html[lang="es"] .faq h2{font-size:36.8px}
+html[lang="es"] .faq summary{font-size:16.1px}
+html[lang="es"] .faq details p{font-size:16.2px}
+html[lang="es"] .last-cta h2{font-size:48.3px}
+html[lang="es"] .footer{font-size:12.5px}
+html[lang="es"] .buy-card h2{font-size:34.5px}
+html[lang="es"] .price span{font-size:15.0px}
+html[lang="es"] .checks li{font-size:16.1px}
+html[lang="es"] .pains h2{font-size:46.0px}
+html[lang="es"] .pain p{font-size:17.2px}
+html[lang="es"] .pains-note{font-size:17.2px}
+html[lang="es"] .buybar span{font-size:16.2px}
+html[lang="es"] .buybar .button{font-size:18.4px}
+@media(max-width:700px){html[lang="es"] .eyebrow{font-size:11.2px}html[lang="es"] .intro{font-size:16.1px}html[lang="es"] .hero-meta{font-size:10.0px}html[lang="es"] .signup-card h2{font-size:36.8px}html[lang="es"] .card-topline{font-size:10.0px}html[lang="es"] .proof-inner>p{font-size:11.2px}html[lang="es"] .proof strong{font-size:31.0px}html[lang="es"] .proof span{font-size:10.0px}html[lang="es"] .inside h2,html[lang="es"] .sample h2{font-size:39.1px}html[lang="es"] blockquote{font-size:29.9px}html[lang="es"] .coach h2{font-size:34.5px}html[lang="es"] .faq h2{font-size:34.5px}html[lang="es"] .last-cta h2{font-size:36.8px}html[lang="es"] .last-cta .eyebrow{font-size:10.0px}html[lang="es"] .footer{font-size:11.2px}html[lang="es"] body{font-size:19.5px}html[lang="es"] .eyebrow{font-size:15.0px}html[lang="es"] .intro,html[lang="es"] .hero-copy>.intro:not(.second){font-size:19.5px}html[lang="es"] .hero-meta{font-size:13.8px}html[lang="es"] .signup-card h2{font-size:39.1px}html[lang="es"] .signup-card .card-intro{font-size:19.5px}html[lang="es"] .signup-card label{font-size:17.2px}html[lang="es"] .signup-card .small{font-size:16.1px}html[lang="es"] .signup-card .consent{font-size:16.2px}html[lang="es"] .card-bottom{font-size:16.1px}html[lang="es"] .button{font-size:19.5px}html[lang="es"] .proof-inner>p{font-size:16.2px}html[lang="es"] .proof strong{font-size:39.1px}html[lang="es"] .proof span{font-size:15.0px}html[lang="es"] .inside h2,html[lang="es"] .sample h2{font-size:42.5px}html[lang="es"] .inside-copy>p:not(.eyebrow),html[lang="es"] .coach p:not(.eyebrow){font-size:19.5px}html[lang="es"] .number{font-size:18.4px}html[lang="es"] .windows h3{font-size:26.4px}html[lang="es"] .windows p{font-size:18.4px}html[lang="es"] .text-link{font-size:19.5px}html[lang="es"] .guide-visual>p{font-size:15.0px}html[lang="es"] .sample>div>p:last-child{font-size:19.5px}html[lang="es"] .script-label{font-size:15.0px}html[lang="es"] .old-line{font-size:31.0px}html[lang="es"] blockquote{font-size:33.3px}html[lang="es"] .script-card .small{font-size:18.4px}html[lang="es"] .coach h2{font-size:39.1px}html[lang="es"] .faq h2{font-size:39.1px}html[lang="es"] .faq summary{font-size:20.7px}html[lang="es"] .faq details p{font-size:18.4px}html[lang="es"] .last-cta .eyebrow{font-size:15.0px}html[lang="es"] .last-cta h2{font-size:40.2px}html[lang="es"] .last-cta .small{font-size:17.2px}html[lang="es"] .footer{font-size:15.0px}html[lang="es"] .pains h2{font-size:39.1px}html[lang="es"] .pain p{font-size:19.5px}html[lang="es"] .pains-note{font-size:18.4px}html[lang="es"] .buy-card h2{font-size:31.0px}html[lang="es"] .price strong{font-size:46.0px}html[lang="es"] .checks li{font-size:18.4px}html[lang="es"] .bio-line{font-size:19.5px}}
